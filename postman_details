@@ -1,0 +1,41 @@
+1) //insert details
+
+method : post
+url : http://localhost:8080/employees
+body->Raw->json
+  {
+    "name" :  "balu",
+    "email" : "balu@gmail.com",
+    "department" : "TESTER",
+    "salary" : 65000
+}
+
+
+2) //Get details
+
+method : get
+url :  http://localhost:8080/employees
+
+//note: no body no json only using url
+
+3)//put details 
+
+method : put
+url : http://localhost:8080/employees/4
+body->Raw->json
+  {
+    "name" :  "balu",
+    "email" : "balu@gmail.com",
+    "department" : "TESTER",
+    "salary" : 65000
+}
+//note: put means partical employee table lo vunna dani modify cheyadam , modify cheyalante last id number este chalu aa data motham modify chestundi
+
+
+4)//delete details
+
+method : delete
+url: http://localhost:8080/employees/4
+
+//note: no body and no json only using url 
+//ye customer details delete avalanukuntunnaro valla id number url last lo iste chala delete avutundi
